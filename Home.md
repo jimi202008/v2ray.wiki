@@ -3,7 +3,7 @@
 备份地址：[ https://github.com/233boy/v2ray/fork](https://github.com/233boy/v2ray/fork)
 安装方法，确保你已经 Fork 了脚本，将 233boy 修改成你的 Github 用户名
 
-git clone https://github.com/233boy/v2ray -b master
+git clone https://github.com/jimi202008/v2ray -b master
 
 cd v2ray
 
